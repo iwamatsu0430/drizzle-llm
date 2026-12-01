@@ -42,8 +42,8 @@
     "README.md"
   ],
   "dependencies": {
-    "glob": "^14.0.2",
-    "minimatch": "^11.0.1",
+    "glob": "^14.0.6",
+    "minimatch": "^11.0.8",
     "ts-morph": "^26.0.0"
   },
   "peerDependencies": {
@@ -64,7 +64,7 @@
   },
   "overrides": {
     "@ts-morph/common": {
-      "minimatch": "11.0.1"
+      "minimatch": "11.0.8"
     }
   }
 }
